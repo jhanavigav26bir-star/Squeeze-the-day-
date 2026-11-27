@@ -1,0 +1,180 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fffaf0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #ff8c00;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+nav {
+    background-color: #333;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Home Section */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #ffe4b5;
+}
+
+.hero h2 {
+    font-size: 35px;
+    color: #e65c00;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 20px;
+}
+
+.hero button {
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Juice Menu */
+.menu {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.menu h2 {
+    color: #e65c00;
+    margin-bottom: 30px;
+}
+
+.juice-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.juice-card {
+    background-color: white;
+    width: 220px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+    transition: 0.3s;
+}
+
+.juice-card:hover {
+    transform: translateY(-8px);
+}
+
+.juice-card .emoji {
+    font-size: 65px;
+}
+
+.juice-card h3 {
+    margin: 15px 0;
+    color: #333;
+}
+
+.juice-card p {
+    margin: 10px;
+    color: #666;
+}
+
+.juice-card button {
+    background-color: #ff8c00;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.juice-card button:hover {
+    background-color: #e65c00;
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #fff0d9;
+}
+
+.about h2 {
+    color: #e65c00;
+    margin-bottom: 20px;
+}
+
+/* Contact Section */
+.contact {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #ffe4b5;
+}
+
+.contact h2 {
+    color: #e65c00;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    nav a {
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .juice-card {
+        width: 90%;
+    }
+}
